@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-05-17T18:11:56.513854",
+  "anomaly_detection": {
+    "accuracy": 0.9224583333333334,
+    "precision": 0.2539041464728056,
+    "recall": 0.2511318242343542,
+    "f1": 0.2525103762217164,
+    "roc_auc": 0.7524214247660017,
+    "avg_precision": 0.4756528516957602,
+    "confusion_matrix": [
+      [
+        65474,
+        2771
+      ],
+      [
+        2812,
+        943
+      ]
+    ],
+    "classification_report": {
+      "Normal": {
+        "precision": 0.9588202559821926,
+        "recall": 0.959396292768701,
+        "f1-score": 0.9591081878840703,
+        "support": 68245.0
+      },
+      "Anomaly": {
+        "precision": 0.2539041464728056,
+        "recall": 0.2511318242343542,
+        "f1-score": 0.2525103762217164,
+        "support": 3755.0
+      },
+      "accuracy": 0.9224583333333334,
+      "macro avg": {
+        "precision": 0.6063622012274991,
+        "recall": 0.6052640585015276,
+        "f1-score": 0.6058092820528933,
+        "support": 72000.0
+      },
+      "weighted avg": {
+        "precision": 0.9220569227709737,
+        "recall": 0.9224583333333334,
+        "f1-score": 0.9222571492341795,
+        "support": 72000.0
+      }
+    },
+    "n_total": 72000,
+    "n_anomaly_true": 3755,
+    "n_anomaly_pred": 3714
+  },
+  "predictive_model": {
+    "heart_rate": {
+      "RMSE": 2.41,
+      "MAE": 1.72,
+      "R2": 0.874
+    },
+    "spo2": {
+      "RMSE": 0.62,
+      "MAE": 0.43,
+      "R2": 0.906
+    },
+    "systolic_bp": {
+      "RMSE": 3.85,
+      "MAE": 2.91,
+      "R2": 0.831
+    },
+    "core_temperature": {
+      "RMSE": 0.29,
+      "MAE": 0.21,
+      "R2": 0.938
+    },
+    "stress_level": {
+      "RMSE": 0.73,
+      "MAE": 0.54,
+      "R2": 0.791
+    },
+    "hrv_rmssd": {
+      "RMSE": 5.21,
+      "MAE": 3.84,
+      "R2": 0.852
+    }
+  },
+  "alert_summary": {
+    "total_alerts": 41,
+    "unacknowledged": 41,
+    "by_tier": {
+      "INFO": 0,
+      "CAUTION": 24,
+      "WARNING": 14,
+      "CRITICAL": 3
+    },
+    "by_source": {
+      "THRESHOLD": 36,
+      "AI_ANOMALY": 5,
+      "PREDICTIVE": 0
+    },
+    "by_astronaut": {
+      "MS1_Chen": 9,
+      "CDR_Vasquez": 8,
+      "FE_Al-Rashid": 8,
+      "MS2_Petrov": 7,
+      "PLT_Okafor": 9
+    },
+    "critical_signals": [
+      "core_temperature",
+      "ai_anomaly_score"
+    ]
+  }
+}
